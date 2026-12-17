@@ -58,7 +58,7 @@ all = [
 ]
 
 [project.urls]
-Repository = "https://github.com/WUST-FOG/mmgnlse-python"
+Repository = "https://github.com/majsylw/mmgnlse-python"
 
 [tool.setuptools.packages.find]
 where = ["src"]

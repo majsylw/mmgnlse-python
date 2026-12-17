@@ -1,6 +1,6 @@
-![CI](https://github.com/WUST-FOG/mmgnlse-python/workflows/CI/badge.svg)
+![CI](https://github.com/majsylw/mmgnlse-python/workflows/CI/badge.svg)
 [![DOI](https://zenodo.org/badge/github/512468854.svg)](https://doi.org/10.5281/zenodo.25284451)
-![Visits](https://badges.pufler.dev/visits/WUST-FOG/mmgnlse-python)
+![Visits](https://badges.pufler.dev/visits/majsylw/mmgnlse-python)
 
 # GMMNLSE Python Solver
 

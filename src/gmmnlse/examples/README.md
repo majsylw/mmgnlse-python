@@ -52,7 +52,7 @@ This directory contains runnable examples demonstrating single-mode analytical v
 ### 5. GRIN10 Normal-Dispersion Beam Self-Cleaning (`05_grin10_beam_self_cleaning.py`)
 * **Literature Reference:** K. Krupa et al., *"Spatial beam self-cleaning in multimode fibres,"* **Nat. Photonics** 11, 237–241 (2017); L. G. Wright et al., *"Self-organized instability in graded-index multimode fibres,"* **Nat. Photonics** 10, 771–776 (2016).
 * **Physics Demonstrated:** Normal-dispersion ($\beta_2 > 0$) spectral broadening and nonlinear Kerr **spatial beam self-cleaning** (irreversible energy condensation from higher-order modes into the fundamental $\text{LP}_{01}$ mode) across 10 modes in a parabolic GRIN fiber.
-* **Key Parameters:** $1030\text{ nm}$ pump, $150\text{ fs}$ Gaussian pulse, $100\text{ kW}$ peak power across 10 modes, $L = 0.20\text{ m}$ ($N = 8192$).
+* **Key Parameters:** $1030\text{ nm}$ pump, $150\text{ fs}$ Gaussian pulse, $100\text{ kW}$ peak power across 10 modes, $L = 0.50\text{ m}$ ($N = 8192$).
 * **Run Command:**
   ```bash
   python examples/05_grin10_beam_self_cleaning.py
